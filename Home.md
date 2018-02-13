@@ -15,14 +15,14 @@ El proyecto consta de una app móvil y de un servicio de _backend_.
 - Crear eventos con recorrido sobre mapa.
 - Apuntarse y participar como corredor de un evento.
 - Mostrar progreso individual de la carrera.
-- Mostrar estadísticas individuales de carrera (velocidad, posición,).
+- Mostrar estadísticas individuales de carrera (velocidad, posición, ritmo...).
 - Mostrar posición relativa a otros corredores mediante señalización.
 - Calcular resultados de la carrera.
 - Compartir resultados en redes sociales.
 
 ## Equipo
 
-El nombre del equipo es **Nombre del equipo**.
+El nombre del equipo es **Nombre de equipo**.
 
 ### Miembros y roles
 
