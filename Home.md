@@ -22,7 +22,7 @@ El proyecto consta de una app móvil y de un servicio de _backend_.
 
 ## Equipo
 
-El nombre del equipo es **Nombre de equipo**.
+El nombre del equipo es **RunTrack**.
 
 ### Miembros y roles
 
