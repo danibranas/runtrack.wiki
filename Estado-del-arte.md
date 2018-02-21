@@ -25,11 +25,36 @@ Strava es una app de seguimiento y red social para corredores y ciclistas. Permi
 - Mostrar alertas de usuario frente a eventos de su cuenta (_saludos_ de amigos, sugerencias, noticias de amigos...)
 - API de integración para otras aplicaciones
 
+### Capturas de pantalla
+
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/strava/strava-1.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/strava/strava-2.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/strava/strava-3.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/strava/strava-4.png)
+
 ## Runtastic Running & Fitness Tracker
+
+### Capturas de pantalla
+
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/runtastic/runtastic-1.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/runtastic/runtastic-2.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/runtastic/runtastic-3.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/runtastic/runtastic-4.png)
 
 ## Fitbit
 
-## Amazfit Watch
+### Capturas de pantalla
+
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/fitbit/fitbit-1.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/fitbit/fitbit-2.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/fitbit/fitbit-3.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/fitbit/fitbit-4.png)
 
 ## Mi Fit
 
+### Capturas de pantalla
+
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/mifit/mifit-1.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/mifit/mifit-2.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/mifit/mifit-3.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/mifit/mifit-4.png)
