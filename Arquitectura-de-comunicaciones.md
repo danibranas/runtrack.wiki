@@ -1,0 +1,1 @@
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/runtrack-architecture.png)
