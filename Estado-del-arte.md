@@ -109,6 +109,7 @@ Mi Fit es la aplicacion móvil de Xiaomi (a través de _Huami Technology_). Su l
 - Medición de sueño
 - Mostrar puntuación con otros usuarios (anónimos)
 - Estadísticas deportivas
+- Compatibilidad con múltiples y variadas actividades
 - Configuración de recordatorios y notificaciones
 - Añadir amigos para ver sus estadísticas. Se añaden en el dispositivo mediante el código de usuario escaneado.
 - Sincronización en la nube (teóricamente) sin acceso web. En la práctica, alguna vez hemos perdido los datos tras desinstalar del dispositivo.
