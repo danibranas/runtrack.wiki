@@ -1,4 +1,4 @@
-En el mercado existen varias apps de temática y/o funcionalidades similares a las del proyecto. Hemos analizado varias de ellas para disponer de comparativas, tendencias actuales, características y diseño a modo de análisis de estado del arte.
+En el mercado existen muchas apps de temática y/o funcionalidades similares a las del proyecto. Hemos analizado varias de ellas para disponer de comparativas, tendencias actuales, características y diseño a modo de análisis de estado del arte. De las seleccionadas, describimos a continuación las que encontramos más destacadas, pues existe bastante similitud entre otras opciones que hacen el análisis redundante.
 
 La mayoría de las apps vistas disponen de dos modos: opción básica gratuita y opción Premium de pago. En este análisis nos centramos en las opciones gratuitas.
 
