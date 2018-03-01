@@ -11,3 +11,9 @@ Presentación en Marvel: [https://marvelapp.com/38hafeg](https://marvelapp.com/3
 
 #### Near Events
 ![](https://github.com/danibranas/runtrack/blob/master/wiki/img/ui/android-studio/near-events-design.png)
+
+#### Track event
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/ui/android-studio/track-event.png)
+
+#### Track event by id
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/ui/android-studio/track-by-id.png)
