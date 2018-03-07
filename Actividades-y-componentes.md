@@ -32,7 +32,7 @@ Actividad que permite cambiar la configuración y los parámetros internos de la
 
 ## Estados de las Activities
 
-| Estado | Created | Started | Resumed | Paused | Stopped |Destroyed |
+| _Activity_ | Created | Started | Resumed | Paused | Stopped |Destroyed |
 |--------|:-------:|:-------:|:-------:|:------:|:-------:|:--------:|
 | Welcome | Inicializar datos | - | Comprobar que usuario está logueado. Si es así, dirigir a `Events` ||||
 | Events |||||||
