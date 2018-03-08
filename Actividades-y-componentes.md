@@ -1,14 +1,20 @@
 # Actividades (Activities)
 
-## Descripción general
+## Tareas clave
 
 ### Welcome
 
-Actividad inicial. Permite al usuario iniciar sesión con su cuenta de Google. Si inicia sesión o ya está iniciado, inicia la actividad `Events`.
+Actividad inicial. Permite al usuario iniciar sesión con su cuenta de Google. Si inicia sesión o ya está iniciado, inicia la actividad `Events`:
+
+- Si usuario logueado, inicia actividad `Events`.
+- Mediante acción de usuario, lanza servicio autenticación de Google. Si correcto, inicia actividad `Events`.
 
 ### Events
 
 Actividad de eventos cercanos. Emplea el servicio de localización y consulta el servidor para mostrar eventos cercanos en un ratio establecido. Si se hace clic en uno, inicia la actividad `StartEvent`.
+
+- Recuperación de memoria de últimos eventos registrados.
+- Usa servicio de localización del terminal.
 
 ### SideMenu
 
