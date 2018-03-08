@@ -1,6 +1,4 @@
-# Actividades (Activities)
-
-## Tareas clave
+## Actividades y tareas clave
 
 ### Welcome
 
@@ -66,7 +64,7 @@ Actividad que permite cambiar la configuración y los parámetros internos de la
 
 ## Servicios
 
-### - Servicio _RunningService_
+### Servicio _RunningService_
 
 Servicio que se encarga de la monitorización de la carrera en segundo plano en caso de que se oculte la pantalla de _tracking_.
 
