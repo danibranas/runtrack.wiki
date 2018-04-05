@@ -1,8 +1,16 @@
 ## _Fragments_ en la app
 
-- `AddEventActivityFragment`.
-- `EventsActivityFragment`.
-- `TrackEventIdActivityFragment`.
+- `AddEventActivityFragment`: pantalla para añadir un evento por diversos métodos.
+- `EventsActivityFragment`: pantalla con el listado de eventos.
+- `TrackEventIdActivityFragment`: pantalla para añadir un evento por id.
+
+Para ello, se crearon los correspondientes archivos `layout/fragment_{...}.xml`. El primer _fragment_ se añade al contenedor principal de forma dinámica (no en el _layout_) para permitir su reemplazo posterior:
+
+```kotlin
+fragmentManager.beginTransaction().add(R.id.main_container, firstFragment).commit()
+// ...
+fragmentManager.beginTransaction().replace(R.id.main_container, anotherFragment).commit()
+```
 
 ## Mockups para pantallas grandes
 
