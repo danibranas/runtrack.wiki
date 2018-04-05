@@ -12,6 +12,11 @@ Presentación en Marvel: [https://marvelapp.com/38hafeg](https://marvelapp.com/3
 ![](https://github.com/danibranas/runtrack/blob/master/wiki/img/ui/mockups/event-details.png)
 ![](https://github.com/danibranas/runtrack/blob/master/wiki/img/ui/mockups/settings.png)
 
+### Mockups pantallas grandes
+
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/ui/mockups/tablet-1.png)
+![](https://github.com/danibranas/runtrack/blob/master/wiki/img/ui/mockups/tablet-2.png)
+
 ## Mockup con editor UI de Android Studio
 
 #### Login
