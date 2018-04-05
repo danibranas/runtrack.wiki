@@ -1,4 +1,4 @@
-## _Fragments_ incorporados
+## _Fragments_ en la app
 
 - `AddEventActivityFragment`.
 - `EventsActivityFragment`.
@@ -6,7 +6,7 @@
 
 ## Mockups para pantallas grandes
 
-Se han incorporado los _mockups_ para pantallas grandes de las actividades que hemos considerados en la página [UI de esta Wiki](https://github.com/danibranas/runtrack/wiki/UI).
+Se han incorporado los _mockups_ para pantallas grandes de las actividades que hemos considerados en la página [UI de esta Wiki](https://github.com/danibranas/runtrack/wiki/UI#mockups-pantallas-grandes).
 
 ## APK
 
