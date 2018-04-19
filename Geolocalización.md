@@ -1,14 +1,12 @@
-La geolocalizacion es una parte importante de la aplicación, pues ésta tiene que almacenar durante el _tracking_ las distintas posiciones del atleta.
+La geolocalizacion es una parte importante de la aplicación, pues ésta tiene que almacenar durante el _tracking_ del evento las distintas posiciones del atleta.
 
 La funcionalidad de geolocalización estimada para la aplicación es:
 
-- `ACCESS_FINE_LOCATION`: se precisa geolocalización precisa durante el _tracking_ de un evento, actualizándose a intervalos en la actividad `TrackingActivity`.
-
-**Inicio de sesión:** Se añadió en la app inicio de sesión con Google en la actividad `LoginActivity`.
+- `ACCESS_FINE_LOCATION`: se precisa geolocalización precisa durante el evento, actualizándose a intervalos en la actividad `TrackingActivity`. En esta versión lo hemos implementado como actualizaciones de geolocalización, aunque hemos planificado realizarlo en un servicio que se ejecute en un hilo independiente.
 
 ### Acceso a Google Play Services
 
-Para la comprobación de los Google Play Services se creó una clase auxiliar `utils.GooglePlayServices` que comprueba la disponibilidad de los servicios:
+La geolocalización está disponible como parte de los servicios de Google Play. Para la comprobación de éstos se creó una clase auxiliar `utils.GooglePlayServices` que comprueba la disponibilidad de los servicios:
 
 ```kotlin
     fun isAvailable(): Boolean {
@@ -21,3 +19,11 @@ Para la comprobación de los Google Play Services se creó una clase auxiliar `u
         }
     }
 ```
+
+### APK
+
+Hemos generado un archivo APK en el que implementamos las comprobaciones de geolocalización y los servicios de Google Play:
+
+https://github.com/danibranas/runtrack/blob/master/wiki/apk/runtrack-app-0.4-location-debug.apk?raw=true
+
+Además, se añadió el **inicio de sesión** con Google en la actividad `LoginActivity`.
