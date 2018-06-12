@@ -9,3 +9,4 @@ Tras la entrega de la práctica, Runtrack es una app funcional. El proyecto tien
 - Subir imágenes y compartir
 - Añadir entrenamientos + históricos
 - Añadir más datos y estadísticas
+- Añadir más idiomas a la app
