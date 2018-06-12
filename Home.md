@@ -16,14 +16,14 @@ El proyecto consta de una app móvil y de un servicio de _backend_ (cuyo reposit
 
 Los casos de uso principales de la aplicación son:
 
-- Crear eventos con recorrido sobre mapa.
 - Apuntarse y participar como corredor de un evento.
 - Mostrar progreso individual de la carrera.
 - Mostrar estadísticas individuales de carrera (velocidad, posición, ritmo...).
 - Mostrar resultados relativa a otros corredores.
 - Calcular resultados de la carrera.
 - Ver eventos cercanos, próximos y pasados.
-- Compartir resultados en redes sociales.
+- Compartir resultados en redes sociales (Twitter).
+- Crear eventos con recorrido sobre mapa (externo).
 
 ### Funcionalidades secundarias
 
