@@ -1,12 +1,14 @@
-Las funcionalidades de sensorizado estimadas para la aplicación son:
+La app finalmente no hace uso de los sensores durante el _tracking_, sino que las realiza en la actividad de diagnóstico. Esto es así porque se planteó que, para los eventos, no tenían sentido estos casos de uso, pues se hacen en el transcurso de una carrera, no un entrenamiento (aunque se pare durante la prueba, el tiempo total es el de llegada a meta).
 
-- `TYPE_HEART_RATE` para el recuento de pulsaciones cardíacas durante el _tracking_ de un evento.
-- `TYPE_STEP_DETECTOR` para la detección de pasos durante el _tracking_ de un evento y pausa del mismo ante la ausencia de pasos.
-- `TYPE_STEP_COUNTER` para el posible recuento de pasos durante un evento. También en el _tracking_.
+Las funcionalidades de sensorizado empleadas en la aplicación son:
+
+- `TYPE_HEART_RATE` para el recuento de pulsaciones cardíacas.
+- `TYPE_STEP_DETECTOR` para la detección de pasos.
+- `TYPE_STEP_COUNTER` para el recuento de pasos.
 
 Hemos encapsulado su comprobación en la clase `utils/Sensors` en el proyecto.
 
-Los sensores se comprobarán en la actividad de _Tracking_ de la app, que también hará uso de la geolocalización. Antes de su implementación final, hemos creado una actividad para probarlo (Accesible mediante `Menu > Check sensors`) con el código necesario.
+La actividad de _Tracking_ de la app hace uso de la geolocalización.
 
 ## APK
 
