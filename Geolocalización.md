@@ -4,7 +4,7 @@ La funcionalidad de geolocalización en la aplicación es:
 
 - `ACCESS_FINE_LOCATION`: se precisa geolocalización precisa durante el evento, actualizándose a intervalos en la actividad `TrackingActivity`. Esto se realiza en un servicio que se ejecute en un hilo independiente.
 
-El cálculo de distancias a partir de posiciones de geolocalización se ha realizado mediante la [ley de los cosenos](https://en.wikipedia.org/wiki/Spherical_law_of_cosines).
+El cálculo de distancias a partir de posiciones de geolocalización se ha realizado mediante la [ley de los cosenos](https://en.wikipedia.org/wiki/Spherical_law_of_cosines) en la utilidad `TrackingUtils`.
 
 ### Acceso a Google Play Services
 
