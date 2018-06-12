@@ -1,4 +1,6 @@
-En la app hacemos tratamiento de imágenes (por ejemplo, para mostrar la imagen de perfil del usuario en el menú o para mostrar los mapas). En principio, no planeamos incluir elementos multimedia de la cámara en la app, ya que los casos de uso definidos no lo contemplan.
+En la app empleamos la cámara para capturar imágenes y hacer la lectura del código QR.
+
+A mayores, en la app hacemos tratamiento de imágenes (por ejemplo, para mostrar la imagen de perfil del usuario en el menú o para mostrar los mapas). No planeamos incluir más elementos multimedia de la cámara en la app, ya que los casos de uso definidos no lo contemplan.
 
 Como **trabajo futuro**, podría ser interesante implementar funcionalidades de elementos multimedia para la app:
 
