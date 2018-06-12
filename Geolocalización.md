@@ -1,8 +1,10 @@
 La geolocalizacion es una parte importante de la aplicación, pues ésta tiene que almacenar durante el _tracking_ del evento las distintas posiciones del atleta.
 
-La funcionalidad de geolocalización estimada para la aplicación es:
+La funcionalidad de geolocalización en la aplicación es:
 
-- `ACCESS_FINE_LOCATION`: se precisa geolocalización precisa durante el evento, actualizándose a intervalos en la actividad `TrackingActivity`. En esta versión lo hemos implementado como actualizaciones de geolocalización, aunque hemos planificado realizarlo en un servicio que se ejecute en un hilo independiente.
+- `ACCESS_FINE_LOCATION`: se precisa geolocalización precisa durante el evento, actualizándose a intervalos en la actividad `TrackingActivity`. Esto se realiza en un servicio que se ejecute en un hilo independiente.
+
+El cálculo de distancias a partir de posiciones de geolocalización se ha realizado mediante la [ley de los cosenos](https://en.wikipedia.org/wiki/Spherical_law_of_cosines).
 
 ### Acceso a Google Play Services
 
